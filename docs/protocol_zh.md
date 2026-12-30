@@ -25,7 +25,7 @@ DACP（Data Access and Collaboration Protocol，数据访问与协作协议）�
 | 算子仓库搜索、版本与制品下载 | HTTP/HTTPS |
 | Union 管理只读看板 | HTTP；查询运行状态及历史，不能据此提交计算任务 |
 
-Union 的共享传输模块对 JSON 消息实施 1 MiB 上限。具体动作、ticket 和字段以 [Union 协议](union_zh.md)、[技术参考](reference_zh.md)、`proto/dacp.proto` 和 `dacp-union-protocol` 实现为准。Job 交换在 Arrow 批次内承载执行帧。[协议规范](protocol-specification_zh.md#6-执行流编码)定义 Flight 封装，[算子流契约](https://github.com/rdcn-link/xstream-codex/blob/main/docs/operator-streams_zh.md)定义执行器进程接口。
+Union 的共享传输模块对 JSON 消息实施 1 MiB 上限。具体动作、ticket 和字段以 [Union 协议](union_zh.md)、[技术参考](reference_zh.md)、`proto/dacp.proto` 和 `dacp-union-protocol` 实现为准。Job 交换在 Arrow 批次内承载执行帧。[协议规范](protocol-specification_zh.md#6-执行流编码)定义 Flight 封装，[算子流契约](https://github.com/rdcn-link/xstream/blob/main/docs/operator-streams_zh.md)定义执行器进程接口。
 
 DACP 与其可选 XStream 连接器共用 `xstream-dacp-protocol` 中的 Flight 客户端连接、证书、流量统计和 Arrow 视图传输实现。`dacp-union-protocol` 补充 Union 服务消息与路由。XStream 的通用执行 API 和引擎不依赖这两个传输模块。
 
@@ -61,4 +61,4 @@ Flight `DoExchange` 的 `OperatorRequest` 在 Job YAML 之外接收 `execution_p
 
 Python：`Source.capabilities("dacp://host:18861", token=token)`；Scala：`Source.capabilities("dacp://host:18861", TlsConfig(tokenFile=Some(tokenPath)))`。凭据不进入返回值。
 
-DACP 提供远程 Item 访问及 Job 提交。服务内嵌本地 XStream 引擎，Union 负责自动成员放置。参见[执行职责](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-targets_zh.md)。
+DACP 提供远程 Item 访问及 Job 提交。服务内嵌本地 XStream 引擎，Union 负责自动成员放置。参见[执行职责](https://github.com/rdcn-link/xstream/blob/main/docs/execution-targets_zh.md)。

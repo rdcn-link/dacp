@@ -85,4 +85,4 @@ The initial implementation rejects joins, aliases, qualified column references, 
 
 ## Semantics and extension implementations
 
-See [XStream records scans](https://github.com/rdcn-link/xstream-codex/blob/main/docs/records-scans.md) for expression semantics, source pushdown and plugin contracts. DACP handles request decoding, authorization and transport; the data layer executes the scan.
+See [XStream records scans](https://github.com/rdcn-link/xstream/blob/main/docs/records-scans.md) for expression semantics, source pushdown and plugin contracts. DACP handles request decoding, authorization and transport; the data layer executes the scan.

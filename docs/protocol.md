@@ -25,7 +25,7 @@ A job contains steps. A step's `id` identifies dependency references; its `title
 | Operator repository search, versions, and artifact downloads | HTTP/HTTPS |
 | Read-only Union management dashboard | HTTP for status and history; it does not authorize computation submission |
 
-The shared Union transport module limits JSON messages to 1 MiB. For exact actions, tickets, and fields, see the [Union protocol](union.md), [technical reference](reference.md), `proto/dacp.proto`, and `dacp-union-protocol`. Job exchanges carry execution frames inside Arrow batches. The [protocol specification](protocol-specification.md#6-execution-stream-encoding) defines the Flight envelope. The [operator stream contract](https://github.com/rdcn-link/xstream-codex/blob/main/docs/operator-streams.md) defines the executor process interface.
+The shared Union transport module limits JSON messages to 1 MiB. For exact actions, tickets, and fields, see the [Union protocol](union.md), [technical reference](reference.md), `proto/dacp.proto`, and `dacp-union-protocol`. Job exchanges carry execution frames inside Arrow batches. The [protocol specification](protocol-specification.md#6-execution-stream-encoding) defines the Flight envelope. The [operator stream contract](https://github.com/rdcn-link/xstream/blob/main/docs/operator-streams.md) defines the executor process interface.
 
 DACP and its optional XStream connector share `xstream-dacp-protocol` for Flight client connections, certificates, traffic accounting and Arrow view transport. `dacp-union-protocol` adds Union service messages and routing. XStream's generic execution API and engine do not depend on either transport module.
 
@@ -61,4 +61,4 @@ The `dacp.capabilities` action takes an empty body and returns `service` (`job_e
 
 Python: `Source.capabilities("dacp://host:18861", token=token)`; Scala: `Source.capabilities("dacp://host:18861", TlsConfig(tokenFile=Some(tokenPath)))`. Responses contain no credentials.
 
-DACP provides remote Item access and Job submission. Servers embed a local XStream engine; Union owns automatic member placement. See [execution responsibilities](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-targets.md) for public contracts and planning.
+DACP provides remote Item access and Job submission. Servers embed a local XStream engine; Union owns automatic member placement. See [execution responsibilities](https://github.com/rdcn-link/xstream/blob/main/docs/execution-targets.md) for public contracts and planning.

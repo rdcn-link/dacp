@@ -1,6 +1,6 @@
 # DACP plugin integration
 
-Install and enable data or execution plugins in a DACP server. For implementation contracts, registration and examples, use the [XStream plugin guide](https://github.com/rdcn-link/xstream-codex/blob/main/docs/plugins.md).
+Install and enable data or execution plugins in a DACP server. For implementation contracts, registration and examples, use the [XStream plugin guide](https://github.com/rdcn-link/xstream/blob/main/docs/plugins.md).
 
 ## Installation and configuration
 

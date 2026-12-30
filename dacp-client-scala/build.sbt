@@ -15,9 +15,9 @@ Test / javaOptions ++= Seq("--add-opens=java.base/java.nio=ALL-UNNAMED", "-Dio.n
 lazy val unionProtocol = RootProject(file("../dacp-union-protocol"))
 dependsOn(unionProtocol)
 
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-scientific-views" % "0.1.0-SNAPSHOT" % "runtime,test"
+libraryDependencies += "cn.conodata" %% "xstream-data-scientific-views" % "0.1.0-SNAPSHOT" % "runtime,test"
 
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-core" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-data-core" % "0.1.0-SNAPSHOT"
 
 // Shared Flight, TLS and view-stream transport.
-libraryDependencies += "io.github.rdcn-link" %% "xstream-dacp-protocol" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-dacp-protocol" % "0.1.0-SNAPSHOT"

@@ -14,7 +14,7 @@ resources:
 
 `max_retries` 表示额外执行尝试次数，默认 0。失败尝试先停止全部参与者、丢弃 Sink 暂存；没有显式检查点时重跑全部步骤，有效的完整检查点则替代已覆盖的上游计算。取消、超时、授权/配置错误、清理失败及提交开始后的失败，都不会触发自动重试。各次尝试共享执行时间预算，Union 的环境准备使用独立超时。
 
-使用 Shell `submit workflow.yaml --policy execution-policy.yaml` 或 SDK 提交。客户端发送策略内容，不发送服务端文件路径。节点/Union 的启动配置限制执行时间、容器临时内存和并发数。[XStream 执行策略参考](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-policy_zh.md)说明字段和资源限制。
+使用 Shell `submit workflow.yaml --policy execution-policy.yaml` 或 SDK 提交。客户端发送策略内容，不发送服务端文件路径。节点/Union 的启动配置限制执行时间、容器临时内存和并发数。[XStream 执行策略参考](https://github.com/rdcn-link/xstream/blob/main/docs/execution-policy_zh.md)说明字段和资源限制。
 
 ## 选择输出检查点
 
@@ -37,7 +37,7 @@ checkpoint_store:
     max_checkpoint_bytes: 268435456
 ```
 
-文件实现随 XStream 执行文件插件提供，Job 不能指定宿主路径，存储超额及校验失败均明确报错。Union 将检查点固定在生产节点，在内部尝试间保留，并在终态调用绑定证书身份的 `release_checkpoints` 操作释放。清理按调度方身份、Union ID 和 Job 执行 ID 隔离，不开放任意产物读取 API。工作节点还会在配置的执行、准备和保留宽限期后回收遗留终态执行；宿主重启清理全部旧检查点。检查点不恢复丢失节点或进程。见 [XStream 检查点契约](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-policy_zh.md#显式输出检查点)。
+文件实现随 XStream 执行文件插件提供，Job 不能指定宿主路径，存储超额及校验失败均明确报错。Union 将检查点固定在生产节点，在内部尝试间保留，并在终态调用绑定证书身份的 `release_checkpoints` 操作释放。清理按调度方身份、Union ID 和 Job 执行 ID 隔离，不开放任意产物读取 API。工作节点还会在配置的执行、准备和保留宽限期后回收遗留终态执行；宿主重启清理全部旧检查点。检查点不恢复丢失节点或进程。见 [XStream 检查点契约](https://github.com/rdcn-link/xstream/blob/main/docs/execution-policy_zh.md#显式输出检查点)。
 
 ## 安全接收暂定结果
 
@@ -71,4 +71,4 @@ SDK Sink 暂存完成后等待整个 Job 的决定。Union 等待全部 Worker �
 
 ## 执行单元模式
 
-节点启动配置支持 `operator_fusion: isolated`、`fused` 或 `auto`（默认）。Union 成员节点将此模式应用于兼容的本地子 Job。`auto` 采用保守的结构代价估计，不代表实测延迟或更快的保证；仍执行兼容性、Sink、检查点及重试边界约束。这不是单个 Job 的执行策略字段。详见[合并参考](https://github.com/rdcn-link/xstream-codex/blob/main/docs/operator-fusion_zh.md)。
+节点启动配置支持 `operator_fusion: isolated`、`fused` 或 `auto`（默认）。Union 成员节点将此模式应用于兼容的本地子 Job。`auto` 采用保守的结构代价估计，不代表实测延迟或更快的保证；仍执行兼容性、Sink、检查点及重试边界约束。这不是单个 Job 的执行策略字段。详见[合并参考](https://github.com/rdcn-link/xstream/blob/main/docs/operator-fusion_zh.md)。

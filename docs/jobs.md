@@ -2,7 +2,7 @@
 
 [中文](jobs_zh.md)
 
-The shared YAML fields, port bindings, source steps and execution semantics are defined in the [XStream Job reference](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jobs.md). This guide covers DACP Shell/SDK submission, Union integration and service credentials.
+The shared YAML fields, port bindings, source steps and execution semantics are defined in the [XStream Job reference](https://github.com/rdcn-link/xstream/blob/main/docs/jobs.md). This guide covers DACP Shell/SDK submission, Union integration and service credentials.
 
 ```mermaid
 sequenceDiagram
@@ -132,7 +132,7 @@ steps:
 
 For an explicitly addressed service, use `uri: dacp://remote.example:18861/weather/observations`. A `context:` URI refers to the DataCatalog bound in the receiving JVM; it is resolved before remote dispatch. Paths address the submission target’s public directory: a node resolves local names, while Union resolves its public names and schedules readers on the owning members. Authors need no internal member addresses.
 
-For item_source parameters, SQL syntax, supported predicates and inference behavior, see the [XStream Job reference](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jobs.md) and [record scan reference](https://github.com/rdcn-link/xstream-codex/blob/main/docs/records-scans.md).
+For item_source parameters, SQL syntax, supported predicates and inference behavior, see the [XStream Job reference](https://github.com/rdcn-link/xstream/blob/main/docs/jobs.md) and [record scan reference](https://github.com/rdcn-link/xstream/blob/main/docs/records-scans.md).
 
 Configure remote credentials on nodes that actually execute reads and separately on the designer. The target service’s token is never forwarded to another service; credentials are not Job parameters. Every member eligible to read an external service should have its required credentials.
 
@@ -141,7 +141,7 @@ remote_item_credentials:
   "dacp://remote.example:18861": /etc/dacp/remote-reader.token
 ```
 
-[Scientific view selections and samples](https://github.com/rdcn-link/xstream-codex/blob/main/docs/designer-scientific.md).
+[Scientific view selections and samples](https://github.com/rdcn-link/xstream/blob/main/docs/designer-scientific.md).
 
 Steps support an optional multiline `description` of up to 8192 characters. It is retained in logical plans and dispatched sub-jobs without changing execution semantics. Edit it in the Designer Step tab; see the XStream Job guide for the full syntax.
 

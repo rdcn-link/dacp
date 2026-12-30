@@ -12,8 +12,8 @@ DACP adds authenticated data publication and access, client SDKs and Shell, inde
 
 | Project | Owns | How DACP uses it |
 |---|---|---|
-| [dacp-codex](https://github.com/rdcn-link/dacp-codex) | Data services, Union, proxy, clients, public integration contracts and service plugins | Main service project |
-| [xstream-codex](https://github.com/rdcn-link/xstream-codex) | Data SDK and format plugins, engine/Runner, Designer, operator SDK, inference, executors and source-analysis plugins | Versioned library dependencies and independent design tools |
+| [dacp-codex](https://github.com/rdcn-link/dacp) | Data services, Union, proxy, clients, public integration contracts and service plugins | Main service project |
+| [xstream-codex](https://github.com/rdcn-link/xstream) | Data SDK and format plugins, engine/Runner, Designer, operator SDK, inference, executors and source-analysis plugins | Versioned library dependencies and independent design tools |
 | [xstream-operator-repository](https://github.com/rdcn-link/xstream-operator-repository) | Public operator/runtime catalog, source-only submission, isolated build and administrator review | Configured public package source; independently deployed |
 | [dacp-website](https://github.com/rdcn-link/dacp-website) | DACP overview, service documentation and downloads | Independent official website |
 | [xstream-website](https://github.com/rdcn-link/xstream-website) | Engine/Designer documentation, operator development/deployment guides, repository directory and integrated Designer demo | Independent ecosystem documentation and design experience |

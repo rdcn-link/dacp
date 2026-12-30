@@ -85,4 +85,4 @@ SQLGlot 在本地把语句解析为类型化扫描表达式，服务器不接收
 
 ## 语义与扩展实现
 
-通用表达式、源端下推和插件契约见 [XStream 记录扫描](https://github.com/rdcn-link/xstream-codex/blob/main/docs/records-scans_zh.md)。DACP 负责请求解码、授权和传输，数据层执行扫描。
+通用表达式、源端下推和插件契约见 [XStream 记录扫描](https://github.com/rdcn-link/xstream/blob/main/docs/records-scans_zh.md)。DACP 负责请求解码、授权和传输，数据层执行扫描。

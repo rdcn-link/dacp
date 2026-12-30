@@ -2,7 +2,7 @@
 
 <img src="assets/dacp-logo.png" alt="DACP" width="160">
 
-[中文](README_zh.md) · [Official website](https://dacp.conox.cn/)
+[中文](README_zh.md) · [Official website](https://dacp.conodata.cn/)
 
 DACP (Data Access and Collaboration Protocol) publishes data and makes it accessible remotely through consistent streaming interfaces. A single node serves files, databases and scientific data and accepts remote Jobs. Union combines independent nodes for cross-center analysis. Clients browse and read data using the same interface in either case.
 
@@ -24,7 +24,7 @@ flowchart LR
 - [Operations guide](docs/operations/README.md): deployment, publication, security, monitoring and maintenance
 - [Development guide](docs/developers/README.md): SDK integration, embedded services and protocols
 - [Documentation by topic](docs/README.md)
-- [Software downloads](https://dacp.conox.cn/downloads)
+- [Software downloads](https://dacp.conodata.cn/downloads)
 
 ## Components
 
@@ -41,7 +41,7 @@ Catalog and Item metadata are public over TLS. Data reads require `reader` or `r
 
 ## Build and run a node
 
-Use JDK 17 and sbt 1.10.x; Python clients require Python 3.10+. Prepare the XStream artifacts described in the [build guide](https://github.com/rdcn-link/xstream-codex/blob/main/docs/repositories.md), then run:
+Use JDK 17 and sbt 1.10.x; Python clients require Python 3.10+. Prepare the XStream artifacts described in the [build guide](https://github.com/rdcn-link/xstream/blob/main/docs/repositories.md), then run:
 
 ```bash
 (cd dacp-server && sbt stage)
@@ -49,4 +49,4 @@ Use JDK 17 and sbt 1.10.x; Python clients require Python 3.10+. Prepare the XStr
 
 Follow [node deployment](docs/operations/README.md) to configure TLS, published data, credentials and execution environments. Use the [weather collaboration example](examples/union/README.md) for a complete Union setup.
 
-Data models, formats, Job authoring and operator development are documented in the [XStream guides](https://xstream.conox.cn/docs.html). Approved operators and runtimes are available from the independent [operator repository](https://repo.conox.cn/).
+Data models, formats, Job authoring and operator development are documented in the [XStream guides](https://xstream.conodata.cn/docs.html). Approved operators and runtimes are available from the independent [operator repository](https://repo.conodata.cn/).

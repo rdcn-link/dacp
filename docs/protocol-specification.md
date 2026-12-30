@@ -242,7 +242,7 @@ The caller authenticates with a runner token, half-closes the write side, consum
 
 ## 11. References and scope
 
-- [DACP protobuf message definitions](https://github.com/rdcn-link/dacp-codex/blob/d68a4e518ce92b4ffa0008cbcabc54afbc480349/proto/dacp.proto)
+- [DACP protobuf message definitions](https://github.com/rdcn-link/dacp/blob/d68a4e518ce92b4ffa0008cbcabc54afbc480349/proto/dacp.proto)
 - [Apache Arrow Flight RPC](https://arrow.apache.org/docs/format/Flight.html) and [Arrow IPC](https://arrow.apache.org/docs/format/Columnar.html#serialization-and-interprocess-communication-ipc)
 - BCP 14 requirement language. [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174)
 - The optional HTTPS S3 service has its own SigV4 exchange and shares Dataset publication policy. [S3-compatible access](s3-service.md)

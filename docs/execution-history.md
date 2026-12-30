@@ -36,7 +36,7 @@ On restart, unfinished records become `interrupted`, with `interruption_detected
 
 ## Developers
 
-For record storage, atomic updates and extension interfaces, see the [XStream execution history API](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-history.md).
+For record storage, atomic updates and extension interfaces, see the [XStream execution history API](https://github.com/rdcn-link/xstream/blob/main/docs/execution-history.md).
 
 `TaskService` covers ordinary Flight Jobs and direct worker requests; `UnionWorker` records node executions and each step; `Coordinator` records global jobs. Record IDs are independent of user step names, so repeated runs never overwrite previous records. Late running-state updates cannot replace terminal outcomes. Pagination currently scans the directory and sorts by creation time, suitable for initial deployments. Database indexing, automatic archival, and remote aggregation of node history are unavailable. U persists its observed node status; each node's local history retains local step transitions.
 

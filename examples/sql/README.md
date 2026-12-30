@@ -38,7 +38,7 @@ with Source.open("dacp://localhost:8815/sales") as ds:
 
 ## Configure the database backend
 
-For PostgreSQL configuration, JDBC options, SQL-to-Arrow type mapping, cursors and streaming behavior, see the [XStream JDBC dataset guide](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jdbc-datasets.md). Combine its catalog settings with DACP listener, TLS and credential configuration to publish data. Database credentials remain on the node; see [DACP authentication and access control](../../docs/security.md) for remote permissions.
+For PostgreSQL configuration, JDBC options, SQL-to-Arrow type mapping, cursors and streaming behavior, see the [XStream JDBC dataset guide](https://github.com/rdcn-link/xstream/blob/main/docs/jdbc-datasets.md). Combine its catalog settings with DACP listener, TLS and credential configuration to publish data. Database credentials remain on the node; see [DACP authentication and access control](../../docs/security.md) for remote permissions.
 
 ## Validation
 

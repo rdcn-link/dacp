@@ -12,8 +12,8 @@ DACP 提供认证数据发布与访问、客户端 SDK 和 Shell、独立 S3 访
 
 | 项目 | 负责内容 | DACP 如何使用 |
 |---|---|---|
-| [dacp-codex](https://github.com/rdcn-link/dacp-codex) | 数据服务、Union、代理、客户端、公开集成契约和服务插件 | 主服务项目 |
-| [xstream-codex](https://github.com/rdcn-link/xstream-codex) | 数据 SDK 和格式插件、引擎/Runner、Designer、算子 SDK、推导、执行器和源码分析插件 | 版本化库依赖与独立设计工具 |
+| [dacp-codex](https://github.com/rdcn-link/dacp) | 数据服务、Union、代理、客户端、公开集成契约和服务插件 | 主服务项目 |
+| [xstream-codex](https://github.com/rdcn-link/xstream) | 数据 SDK 和格式插件、引擎/Runner、Designer、算子 SDK、推导、执行器和源码分析插件 | 版本化库依赖与独立设计工具 |
 | [xstream-operator-repository](https://github.com/rdcn-link/xstream-operator-repository) | 公开算子/运行环境目录、仅源码提交、隔离构建和管理员审核 | 配置的公共程序包来源，独立部署 |
 | [dacp-website](https://github.com/rdcn-link/dacp-website) | DACP 介绍、服务文档与下载 | 独立官方网站 |
 | [xstream-website](https://github.com/rdcn-link/xstream-website) | 引擎/Designer 文档、算子开发与部署指导、仓库目录和集成 Designer 演示 | 独立生态文档与设计体验 |

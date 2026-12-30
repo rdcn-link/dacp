@@ -4,10 +4,10 @@
 
 DACP publishes Datasets and provides remote data access and Job execution. XStream supplies dataset configuration, format readers and local execution.
 
-- [Data model and Items](https://github.com/rdcn-link/xstream-codex/blob/main/docs/data-model.md)
-- [File formats, archives and reader options](https://github.com/rdcn-link/xstream-codex/blob/main/docs/file-formats.md)
-- [Dataset provider configuration and extensions](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-providers.md)
-- [Job language](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jobs.md) · [Submit remote Jobs](jobs.md)
+- [Data model and Items](https://github.com/rdcn-link/xstream/blob/main/docs/data-model.md)
+- [File formats, archives and reader options](https://github.com/rdcn-link/xstream/blob/main/docs/file-formats.md)
+- [Dataset provider configuration and extensions](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-providers.md)
+- [Job language](https://github.com/rdcn-link/xstream/blob/main/docs/jobs.md) · [Submit remote Jobs](jobs.md)
 
 ## Protocol and configuration
 
@@ -55,7 +55,7 @@ Remote Job execution accepts public versioned operators from the configured oper
 
 ## DataCatalog
 
-`data_catalog` selects a catalog provider and passes private plugin settings through `source`; it cannot coexist with nonempty `datasets`. Omission selects the static catalog. See [dynamic catalogs](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-catalogs.md) for contracts, JDBC examples, discovery, and authorization. Standard Flight `ListFlights` returns public Dataset URIs and descriptions without additional data grants without Item contents.
+`data_catalog` selects a catalog provider and passes private plugin settings through `source`; it cannot coexist with nonempty `datasets`. Omission selects the static catalog. See [dynamic catalogs](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-catalogs.md) for contracts, JDBC examples, discovery, and authorization. Standard Flight `ListFlights` returns public Dataset URIs and descriptions without additional data grants without Item contents.
 
 ## S3-compatible endpoint
 

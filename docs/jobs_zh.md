@@ -2,7 +2,7 @@
 
 [English](jobs.md)
 
-公共 YAML 字段、端口连接、源步骤和执行语义见 [XStream 作业参考](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jobs_zh.md)。本页说明 DACP Shell／SDK 提交、Union 集成和服务凭据。
+公共 YAML 字段、端口连接、源步骤和执行语义见 [XStream 作业参考](https://github.com/rdcn-link/xstream/blob/main/docs/jobs_zh.md)。本页说明 DACP Shell／SDK 提交、Union 集成和服务凭据。
 
 ```mermaid
 sequenceDiagram
@@ -132,7 +132,7 @@ steps:
 
 显式指定服务时，使用 `uri: dacp://remote.example:18861/weather/observations`。`context:` URI 引用接收 Job 的 JVM 绑定的 DataCatalog，在远程下发之前固定数据源。路径属于提交目标的公开目录：普通节点解析本地名称，Union 解析其公开名称并调度至数据所在成员。Job 不需要知道内部成员地址。
 
-item_source 参数、SQL 语法、支持的谓词及推导行为见 [XStream Job 参考](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jobs_zh.md)与[记录扫描参考](https://github.com/rdcn-link/xstream-codex/blob/main/docs/records-scans_zh.md)。
+item_source 参数、SQL 语法、支持的谓词及推导行为见 [XStream Job 参考](https://github.com/rdcn-link/xstream/blob/main/docs/jobs_zh.md)与[记录扫描参考](https://github.com/rdcn-link/xstream/blob/main/docs/records-scans_zh.md)。
 
 远程凭据配置在实际执行读取的节点，设计器也需单独配置相同服务的读取凭据；不会将目标服务的 Token 转发给其他服务，也不允许在 Job 中携带凭据。Union 选中的任意读取成员应具备所需凭据。
 
@@ -141,7 +141,7 @@ remote_item_credentials:
   "dacp://remote.example:18861": /etc/dacp/remote-reader.token
 ```
 
-[科学视图选择与样例](https://github.com/rdcn-link/xstream-codex/blob/main/docs/designer-scientific_zh.md)。
+[科学视图选择与样例](https://github.com/rdcn-link/xstream/blob/main/docs/designer-scientific_zh.md)。
 
 步骤可选 `description` 为最多 8192 个字符的多行说明，保留在逻辑计划及下发的子 Job 中，不改变执行语义。设计器的 Step 属性页可直接编辑；完整 Job 语法见 XStream 的 Job 文档。
 

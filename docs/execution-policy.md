@@ -14,7 +14,7 @@ resources:
 
 `max_retries` is the number of additional execution attempts, default zero. Every failed attempt stops all participants and discards staged Sink results before retrying. Without explicit checkpoints all steps rerun; valid committed checkpoints replace covered upstream work. Cancellation, timeout, authorization/configuration errors, cleanup failures and failures after commit starts do not trigger automatic retries. All attempts share the execution budget; Union environment preparation has its own deadline.
 
-Use Shell `submit workflow.yaml --policy execution-policy.yaml` or the SDK. The client sends policy contents, not a server filesystem path. Node/Union startup configuration bounds execution time, container temporary memory and concurrency. The [XStream execution policy reference](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-policy.md) defines fields and resource limits.
+Use Shell `submit workflow.yaml --policy execution-policy.yaml` or the SDK. The client sends policy contents, not a server filesystem path. Node/Union startup configuration bounds execution time, container temporary memory and concurrency. The [XStream execution policy reference](https://github.com/rdcn-link/xstream/blob/main/docs/execution-policy.md) defines fields and resource limits.
 
 ## Select output checkpoints
 
@@ -37,7 +37,7 @@ checkpoint_store:
     max_checkpoint_bytes: 268435456
 ```
 
-The file provider ships in XStream's execution-file plugin. Jobs cannot select host paths. Storage quota and integrity failures are explicit. Union pins checkpoints to their producing member, preserves them between internal attempts, and invokes the certificate-bound `release_checkpoints` operation on terminal completion. Cleanup is scoped by scheduler identity, Union ID and Job execution ID. No arbitrary artifact-read API is exposed. Workers also reclaim abandoned terminal runs after the configured execution, preparation and retention grace periods; host restart clears all old checkpoint files. Checkpoints do not restore lost nodes or processes. See the [XStream checkpoint contract](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-policy.md#explicit-output-checkpoints).
+The file provider ships in XStream's execution-file plugin. Jobs cannot select host paths. Storage quota and integrity failures are explicit. Union pins checkpoints to their producing member, preserves them between internal attempts, and invokes the certificate-bound `release_checkpoints` operation on terminal completion. Cleanup is scoped by scheduler identity, Union ID and Job execution ID. No arbitrary artifact-read API is exposed. Workers also reclaim abandoned terminal runs after the configured execution, preparation and retention grace periods; host restart clears all old checkpoint files. Checkpoints do not restore lost nodes or processes. See the [XStream checkpoint contract](https://github.com/rdcn-link/xstream/blob/main/docs/execution-policy.md#explicit-output-checkpoints).
 
 ## Consume provisional results safely
 
@@ -71,4 +71,4 @@ To rerun manually, submit the saved Job and resolved variables as a new Job. Sta
 
 ## Execution-unit mode
 
-Node startup configuration accepts `operator_fusion: isolated`, `fused` or `auto` (default). Union member nodes apply this mode to compatible local sub-Jobs. `auto` uses a conservative structural cost estimate, not measured latency or a guarantee of better performance. Compatibility, Sink, checkpoint and retry boundaries remain enforced. This is not a per-Job policy field. See the [fusion reference](https://github.com/rdcn-link/xstream-codex/blob/main/docs/operator-fusion.md).
+Node startup configuration accepts `operator_fusion: isolated`, `fused` or `auto` (default). Union member nodes apply this mode to compatible local sub-Jobs. `auto` uses a conservative structural cost estimate, not measured latency or a guarantee of better performance. Compatibility, Sink, checkpoint and retry boundaries remain enforced. This is not a per-Job policy field. See the [fusion reference](https://github.com/rdcn-link/xstream/blob/main/docs/operator-fusion.md).

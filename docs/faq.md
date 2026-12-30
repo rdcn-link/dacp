@@ -284,7 +284,7 @@ data_catalog:
 
 `business-catalog` and `source.endpoint` are illustrative settings owned and validated by your plugin, not a built-in HTTP catalog connector. Do not combine `data_catalog` with a nonempty static `datasets` configuration. The adapter owns its refresh/cache policy, backend timeouts, cancellation checks, concurrent access and resource cleanup. Backend discovery failures must not be reported as an empty catalog. Dataset descriptions require public `title` and `description` fields; backend credentials and private storage settings must not appear in public metadata.
 
-See [DACP plugin installation](plugins.md), [dynamic catalogs](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-catalogs.md), [Dataset providers](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-providers.md) and [Item/stream access](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-access.md). The existing complete provider examples use Scala; a complete pure-Java integration example is not currently provided.
+See [DACP plugin installation](plugins.md), [dynamic catalogs](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-catalogs.md), [Dataset providers](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-providers.md) and [Item/stream access](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-access.md). The existing complete provider examples use Scala; a complete pure-Java integration example is not currently provided.
 
 ## 16. How can I tune or extend physical plan optimization?
 

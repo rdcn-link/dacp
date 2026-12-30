@@ -38,7 +38,7 @@ with Source.open("dacp://localhost:8815/sales") as ds:
 
 ## 配置数据库后端
 
-PostgreSQL 连接配置、JDBC 参数、SQL 到 Arrow 的类型映射、游标与流式读取语义，见 [XStream JDBC 数据集指南](https://github.com/rdcn-link/xstream-codex/blob/main/docs/jdbc-datasets_zh.md)。将其中的数据目录配置与 DACP 的监听、TLS 和凭据配置合并即可发布。数据库凭据保留在节点上；远程调用权限见 [DACP 认证与访问控制](../../docs/security_zh.md)。
+PostgreSQL 连接配置、JDBC 参数、SQL 到 Arrow 的类型映射、游标与流式读取语义，见 [XStream JDBC 数据集指南](https://github.com/rdcn-link/xstream/blob/main/docs/jdbc-datasets_zh.md)。将其中的数据目录配置与 DACP 的监听、TLS 和凭据配置合并即可发布。数据库凭据保留在节点上；远程调用权限见 [DACP 认证与访问控制](../../docs/security_zh.md)。
 
 ## 验证
 

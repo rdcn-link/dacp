@@ -242,7 +242,7 @@ steps:
 
 ## 11. 参考资料与适用范围
 
-- [DACP protobuf 消息定义](https://github.com/rdcn-link/dacp-codex/blob/d68a4e518ce92b4ffa0008cbcabc54afbc480349/proto/dacp.proto)
+- [DACP protobuf 消息定义](https://github.com/rdcn-link/dacp/blob/d68a4e518ce92b4ffa0008cbcabc54afbc480349/proto/dacp.proto)
 - [Apache Arrow Flight RPC](https://arrow.apache.org/docs/format/Flight.html) 与 [Arrow IPC](https://arrow.apache.org/docs/format/Columnar.html#serialization-and-interprocess-communication-ipc)
 - BCP 14 要求用语。 [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) 与 [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174)
 - 可选的 HTTPS S3 服务采用独立的 SigV4 交互，沿用相同的数据集发布策略。 [兼容 S3 的访问方式](s3-service_zh.md)

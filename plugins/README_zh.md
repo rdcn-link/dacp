@@ -4,7 +4,7 @@
 
 - [服务器插件安装与生命周期](../docs/plugins_zh.md)
 - [DACP 集成示例](../examples/plugins/README_zh.md)
-- [XStream 插件开发与注册](https://github.com/rdcn-link/xstream-codex/blob/main/docs/plugins_zh.md)
-- [XStream 数据实现与依赖](https://github.com/rdcn-link/xstream-codex/blob/main/xstream-data/README_zh.md)
+- [XStream 插件开发与注册](https://github.com/rdcn-link/xstream/blob/main/docs/plugins_zh.md)
+- [XStream 数据实现与依赖](https://github.com/rdcn-link/xstream/blob/main/xstream-data/README_zh.md)
 
 此源码目录用于保存集成说明；本地插件安装目录使用 `.dacp-plugins/` 等独立路径。

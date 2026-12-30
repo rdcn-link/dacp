@@ -1,6 +1,6 @@
 # DACP 插件接入
 
-在 DACP 服务器中安装并启用数据或执行插件。插件开发、注册契约及示例见 [XStream 插件指南](https://github.com/rdcn-link/xstream-codex/blob/main/docs/plugins_zh.md)。
+在 DACP 服务器中安装并启用数据或执行插件。插件开发、注册契约及示例见 [XStream 插件指南](https://github.com/rdcn-link/xstream/blob/main/docs/plugins_zh.md)。
 
 ## 安装与配置
 

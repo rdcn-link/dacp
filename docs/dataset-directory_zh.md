@@ -45,7 +45,7 @@ datasets:
 
 ## 动态目录
 
-目录读取不会打开数据流。动态目录的配置、描述 JSON 契约及 provider 示例见 [XStream 数据目录指南](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-catalogs_zh.md)。Union 对重命名的公开 Dataset 保留原始描述。
+目录读取不会打开数据流。动态目录的配置、描述 JSON 契约及 provider 示例见 [XStream 数据目录指南](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-catalogs_zh.md)。Union 对重命名的公开 Dataset 保留原始描述。
 
 ## Shell
 

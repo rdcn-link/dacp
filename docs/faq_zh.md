@@ -284,7 +284,7 @@ data_catalog:
 
 `business-catalog` 和 `source.endpoint` 是由自定义插件解释、校验的示例设置，并非内置的 HTTP 目录连接器。`data_catalog` 不能与非空的静态 `datasets` 配置并存。适配层负责刷新与缓存策略、后端超时、取消检查、并发访问和资源清理；发现失败不能伪装为空目录。Dataset 描述必须包含公开的 `title` 和 `description` 字段，后端凭据及私有存储设置不能进入公共元数据。
 
-参见 [DACP 插件安装](plugins_zh.md)、[动态目录](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-catalogs_zh.md)、[Dataset 提供器](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-providers_zh.md)和 [Item 与流访问](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-access_zh.md)。现有完整提供器示例采用 Scala，目前未提供完整的纯 Java 接入示例。
+参见 [DACP 插件安装](plugins_zh.md)、[动态目录](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-catalogs_zh.md)、[Dataset 提供器](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-providers_zh.md)和 [Item 与流访问](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-access_zh.md)。现有完整提供器示例采用 Scala，目前未提供完整的纯 Java 接入示例。
 
 ## 16. 如何调整或二次扩展物理计划优化？
 

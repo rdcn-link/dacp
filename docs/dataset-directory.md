@@ -44,7 +44,7 @@ datasets:
 
 ## Dynamic directories
 
-Reading a directory does not open data streams. For catalog configuration, the description JSON contract and provider examples, see the [XStream catalog guide](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-catalogs.md). Union preserves the original description of a renamed public Dataset.
+Reading a directory does not open data streams. For catalog configuration, the description JSON contract and provider examples, see the [XStream catalog guide](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-catalogs.md). Union preserves the original description of a renamed public Dataset.
 
 ## Shell
 

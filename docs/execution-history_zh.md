@@ -36,7 +36,7 @@ Union HTTP 看板的“执行历史”可分页查看 U 的持久化作业、任
 
 ## 开发
 
-记录存储、原子更新及扩展接口见 [XStream 执行历史 API](https://github.com/rdcn-link/xstream-codex/blob/main/docs/execution-history_zh.md)。
+记录存储、原子更新及扩展接口见 [XStream 执行历史 API](https://github.com/rdcn-link/xstream/blob/main/docs/execution-history_zh.md)。
 
 `TaskService` 覆盖普通 Flight Job 与直接 worker 请求；`UnionWorker` 记录节点执行和每项 task；`Coordinator` 记录全局作业。记录标识独立于用户提供的任务名称，因此重复运行同一任务不会覆盖旧记录。终态不会被迟到的运行状态覆盖。当前采用目录扫描、按创建时间排序的分页，适合初期部署；尚无数据库索引、自动归档或远端汇总节点历史的功能。U 持久化的是其观察到的节点状态；每个节点的本地记录保留本地任务状态转换。
 

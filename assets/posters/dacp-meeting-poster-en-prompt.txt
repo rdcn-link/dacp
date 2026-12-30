@@ -26,7 +26,7 @@ Below feature blocks a concise line:
 Footer:
 "Server / Union / Client SDK / Shell"
 "Explore the project"
-"github.com/rdcn-link/dacp-codex"
+"github.com/rdcn-link/dacp"
 Small "MVP" badge.
 Only include the exact copy specified, with readable text and no invented claims or performance numbers. Preserve existing brand identity; no stock circuits, QR codes, partner logos, gradients or glows. The final image is the poster itself, not a mockup.
 

@@ -11,7 +11,7 @@ Test / javaOptions ++= (Compile / javaOptions).value
 enablePlugins(JavaAppPackaging)
 Universal / javaOptions ++= Seq("-J--add-opens=java.base/java.nio=ALL-UNNAMED", "-J-Dio.netty.tryReflectionSetAccessible=true")
 
-// Package the full logo and compact C favicons.
+// Package the canonical DACP mark and its raster derivatives.
 Compile / resourceGenerators += Def.task {
   Seq("dacp-mark.svg", "dacp-logo.png", "dacp-favicon.png", "dacp-favicon.ico").map { name =>
     val output = (Compile / resourceManaged).value / "web" / name
@@ -24,16 +24,16 @@ lazy val collaborationClient=RootProject(file("../dacp-collaboration-client-scal
 dependsOn(collaborationClient)
 
 // Bundle codec/parser dependencies explicitly in the Union distribution and embedded-node tests.
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-fasta" % "0.1.0-SNAPSHOT" % "runtime,test"
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-fits" % "0.1.0-SNAPSHOT" % "runtime,test"
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-netcdf" % "0.1.0-SNAPSHOT" % "runtime,test"
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-scientific-views" % "0.1.0-SNAPSHOT" % "runtime,test"
+libraryDependencies += "cn.conodata" %% "xstream-data-fasta" % "0.1.0-SNAPSHOT" % "runtime,test"
+libraryDependencies += "cn.conodata" %% "xstream-data-fits" % "0.1.0-SNAPSHOT" % "runtime,test"
+libraryDependencies += "cn.conodata" %% "xstream-data-netcdf" % "0.1.0-SNAPSHOT" % "runtime,test"
+libraryDependencies += "cn.conodata" %% "xstream-data-scientific-views" % "0.1.0-SNAPSHOT" % "runtime,test"
 
-libraryDependencies += "io.github.rdcn-link" %% "xstream-data-core" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-data-core" % "0.1.0-SNAPSHOT"
 
-libraryDependencies += "io.github.rdcn-link" %% "xstream-operator-inference" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-operator-inference" % "0.1.0-SNAPSHOT"
 
-libraryDependencies += "io.github.rdcn-link" %% "xstream-execution-api" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-execution-api" % "0.1.0-SNAPSHOT"
 
 // Shared Flight, TLS and view-stream transport.
-libraryDependencies += "io.github.rdcn-link" %% "xstream-dacp-protocol" % "0.1.0-SNAPSHOT"
+libraryDependencies += "cn.conodata" %% "xstream-dacp-protocol" % "0.1.0-SNAPSHOT"

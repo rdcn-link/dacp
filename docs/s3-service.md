@@ -30,7 +30,7 @@ This read-only HTTPS endpoint uses the node TLS certificate. Listings and HEAD m
 - Every request reads the live catalog and metadata without a persistent cache. Request-scoped Dataset leases are released after completion, failure, or cancellation.
 - Use path-style URLs: `https://host:port/bucket/key`; virtual-host bucket addresses are unsupported. Dataset names are preserved. For compatibility with AWS CLI/SDK bucket validation, choose dataset names that satisfy S3 bucket naming rules.
 
-S3 uses the node’s existing Datasets and Items without a second backend registration. Original bytes take precedence; for records-only Items, see [XStream JSONL bytes behavior](https://github.com/rdcn-link/xstream-codex/blob/main/docs/dataset-access.md#derived-jsonl-bytes). S3 keys do not gain a `.jsonl` suffix. Unknown-size objects use chunked HTTP downloads, omit Size from listings, and omit Content-Length on HEAD; managed download tools requiring a known size may not support these objects.
+S3 uses the node’s existing Datasets and Items without a second backend registration. Original bytes take precedence; for records-only Items, see [XStream JSONL bytes behavior](https://github.com/rdcn-link/xstream/blob/main/docs/dataset-access.md#derived-jsonl-bytes). S3 keys do not gain a `.jsonl` suffix. Unknown-size objects use chunked HTTP downloads, omit Size from listings, and omit Content-Length on HEAD; managed download tools requiring a known size may not support these objects.
 
 ## Client examples
 
